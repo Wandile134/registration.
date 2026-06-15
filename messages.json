@@ -1,0 +1,58 @@
+[
+    {
+        "recipient": "+27834557896",
+        "messageID": "5685842249",
+        "messageHash": "56:1:DID CAKE?",
+        "message": "Did you get the cake?",
+        "status": "sent"
+    },
+    {
+        "recipient": "0838884567",
+        "messageID": "9561039851",
+        "messageHash": "95:2:IT TIME!",
+        "message": "It is dinner time!",
+        "status": "sent"
+    },
+    {
+        "recipient": "+27834557896",
+        "messageID": "2890213507",
+        "messageHash": "28:1:DID CAKE?",
+        "message": "Did you get the cake?",
+        "status": "sent"
+    },
+    {
+        "recipient": "0838884567",
+        "messageID": "4578524167",
+        "messageHash": "45:4:IT TIME!",
+        "message": "It is dinner time!",
+        "status": "sent"
+    },
+    {
+        "recipient": "+27838884567",
+        "messageID": "2549979574",
+        "messageHash": "25:3:WHERE TIME.",
+        "message": "Where are you? You are late! I have asked you to be on time.",
+        "status": "stored"
+    },
+    {
+        "recipient": "+27838884567",
+        "messageID": "8752879630",
+        "messageHash": "87:4:OK, YOU.",
+        "message": "Ok, I am leaving without you.",
+        "status": "stored"
+    },
+    {
+        "recipient": "+27838884567",
+        "messageID": "5305287189",
+        "messageHash": "53:2:WHERE TIME.",
+        "message": "Where are you? You are late! I have asked you to be on time.",
+        "status": "stored"
+    },
+    {
+        "recipient": "+27838884567",
+        "messageID": "8785452379",
+        "messageHash": "87:5:OK, YOU.",
+        "message": "Ok, I am leaving without you.",
+        "status": "stored"
+    }
+]
